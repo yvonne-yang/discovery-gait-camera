@@ -1,0 +1,7 @@
+numpy
+pillow
+# mediapipe also installs OpenCV (opencv-contrib-python).
+# On an Intel Mac, change this line to: mediapipe==0.10.21
+mediapipe
+# pylibfreenect2 is installed separately after libfreenect2 is built.
+# See SETUP_mac.md.
